@@ -1,0 +1,431 @@
+<!doctype html>
+<html>
+
+<head>
+    <title>Bootstrap Assignment-1</title>
+    <meta charset="UTF-8">
+    <meta name="veiwport" content="width=device-width,initial-scale=0.1">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <style>
+        body {
+            background: #f8f9fa;
+        }
+
+        .sec1 {
+            background: linear-gradient(120deg, #3389dd 0%, #5b3c93 100%);
+            color: white;
+            padding: 50px 0;
+            height: 400px;
+        }
+
+        .stats-card {
+            background: rgba(255, 255, 255, 0.2);
+            border: none;
+            color: blue;
+            box-shadow: none;
+            height: 70px;
+        }
+
+        .service-card:hover {
+            box-shadow: 0 8px 22px rgba(0, 0, 0, .15);
+            transform: translateY(-4px);
+        }
+    </style>
+</head>
+
+<body>
+    <!-- As a link -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-primary sticky-top mb-0">
+        <div class="container">
+            <a class="navbar-brand fw-bold" href="#">&#127973;Sai Super Hospital</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse justify-content-end" id="navbarNav">
+                <ul class="navbar-nav">
+                    <li class="nav-item"><a class="nav-link" href="#services">Home</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#doctors">Services</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#departments">Doctors</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#visit">Departments</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#contactus">Contact</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+    <section class="sec1">
+        <div class="container d-flex">
+            <div class="row align-items-center">
+                <div class="col-lg-4">
+                    <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleControls"
+            data-bs-slide="prev">
+            <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+            <span class="visually-hidden">Previous</span>
+        </button>
+        <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleControls"
+            data-bs-slide="next">
+            <span class="carousel-control-next-icon" aria-hidden="true"></span>
+            <span class="visually-hidden">Next</span>
+        </button>
+                    <div id="carouselExampleControls" class="carousel slide p-3" style="width:300%;"
+                        data-bs-ride="carousel">
+                        <div class="carousel-inner">
+                            <div class="carousel-item active">
+                                <h1 class="fw-bolder  ">Welcome to Sai Super Hospital</h1>
+                                <p class="lead">Providing exceptional healthcare services with compassion and excellence
+                                    for over 25
+                                    years.</p>
+                                <a href="#" class="btn btn-light me-2">Book Appointment</a>
+                                <a href="#" class="btn btn-outline-light">Emergency:911</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="col-lg-5  p-3 m-auto bg-white border border-2 border-black" style="height:200px;">
+                <div class="row g-3">
+                    <div class="col-md-6">
+                        <div class="card stats-card text-center p-1">
+                            <div class="h4 mb-0">500+</div>
+                            <span>Expert Doctors</span>
+                        </div>
+                    </div>
+                    <div class="col-md-6">
+                        <div class="card stats-card text-center p-1">
+                            <div class="h4 mb-0">50k+</div>
+                            <span>Patients</span>
+                        </div>
+                    </div>
+                    <div class="col-md-6">
+                        <div class="card stats-card text-center p-1">
+                            <div class="h4 mb-0">20+</div>
+                            <span>Departments</span>
+                        </div>
+                    </div>
+                    <div class="col-md-6">
+                        <div class="card stats-card text-center p-1">
+                            <div class="h4 mb-0">15</div>
+                            <span>Years</span>
+                        </div>
+                    </div>
+        <div class="carousel-item">
+            <img src="./images/ICU.jpg" class="d-block w-100" alt="...">
+            <div class="carousel-item active">
+                <h5>Our Services</h5>
+            </div>
+        </div>
+        <div class="carousel-item">
+            <img src="..." class="d-block w-100" alt="...">
+        </div>
+        </div>
+        </div>
+    </section>
+    <section id="services" class="py-5">
+        <div class="container">
+            <div class="section-title text-center" style="font-size:2rem; font-weight:700;">Our Services</div>
+            <div class="row g-4">
+                <div class="col-lg-4 col-md-6">
+                    <div class="card service-card text-center p-3">
+                        <img src="./images/EMC.jpg" style="height:75px;width:100px;margin:auto;">
+                        <h6>Emergency Care</h6>
+                        <p>24/7 emergency medical services with
+                            state-of-the-art facilities and experienced staff.</p>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6">
+                    <div class="card service-card text-center p-3">
+                        <img src="./images/CAP.jpg" style="height:100px;width:100px;margin:auto;">
+                        <h6>Pharmacy</h6>
+                        <p>Full-service pharmacy with wide range of medications.</p>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6">
+                    <div class="card service-card text-center p-3">
+                        <img src="./images/lab.jpg" style="height:75px;width:100px;margin:auto;">
+                        <h6>Laboratory</h6>
+                        <p>Advanced diagnostic services with accurate and quick test results.</p>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6">
+                    <div class="card service-card text-center p-3">
+                        <img src="./images/ICU.jpg" style="height:75px;width:100px;margin:auto;">
+                        <h6>ICU Services</h6>
+                        <p>Critical care units eequipped with modern life-support systems.</p>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6">
+                    <div class="card service-card text-center p-3">
+                        <img src="./images/PT.jpg" style="height:75px;width:100px;margin:auto;">
+                        <h6>Physiotherapy</h6>
+                        <p>Rehabilitation and physical theerapy services for recovery and wellness.</p>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6">
+                    <div class="card service-card text-center p-3">
+                        <img src="./images/AMcab.jpg" style="height:75px;width:100px;margin:auto;">
+                        <h6>Ambulance</h6>
+                        <p>Fast and reliable ambulance services availabel round the clock.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <h2 class="text-center pt-5" id="doctors">Our Exeprt Doctors</h2>
+    <div class="container row row-cols-1 row-cols-md-4 g-3 d-flex w-auto text-center"
+        style="width:50%;margin-left:100px;margin-top:10px">
+        <div class="col">
+            <div class="card h-100">
+                <img src="./images/doc1.jpg" class="card-img-top" alt="doctor1">
+                <div class="card-body border border-1">
+                    <h5 class="card-title">Dr.Jhon Smith</h5>
+                    <h6 class="card-subtitle mb-2 text-muted">Cardiology</h6>
+                    <p class="card-text">15 years of experience in cardiac care and surgery.</p>
+                </div>
+            </div>
+        </div>
+        <div class="col">
+            <div class="card h-100">
+                <img src="./images/doc2.jpg" class="card-img-top" alt="doctor2">
+                <div class="card-body border border-1">
+                    <h5 class="card-title">Dr.Sam Smith</h5>
+                    <h6 class="card-subtitle mb-2 text-muted">Pediatrician</h6>
+                    <p class="card-text">Specialized in child healthcare with 12 years experience.</p>
+                </div>
+            </div>
+        </div>
+        <div class="col">
+            <div class="card h-100">
+                <img src="./images/doc3.jpg" class="card-img-top" alt="doctor3">
+                <div class="card-body border border-1">
+                    <h5 class="card-title">Dr.Michel</h5>
+                    <h6 class="card-subtitle mb-2 text-muted">Neurologist</h6>
+                    <p class="card-text">Expert in brain and nervous sustem disorders.</p>
+                </div>
+            </div>
+        </div>
+        <div class="col">
+            <div class="card h-100">
+                <img src="./images/doc4.jpg" class="card-img-top" alt="doctors4">
+                <div class="card-body border border-1">
+                    <h5 class="card-title"></h5>Dr.Emily Davis</h5>
+                    <h6 class="card-subtitle mb-2 text-muted">Orthopedic</h6>
+                    <p class="card-text">Specialist in bone and joint treatments.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div class="contianer border border-2 p-5 text-center m-3" id="departments" style="width:98%">
+        <div>
+            <h1 class="text-center">Our Departments</h1>
+        </div>
+        <div class="contianer border border-2" style="width:50%">
+            <ul class="nav nav-tabs justify-content-evenly" id="myTab" role="tablist">
+                <li class="nav-item" role="presentation">
+                    <button class="nav-link active" id="Cardiology-tab" data-bs-toggle="tab"
+                        data-bs-target="#Cardiology" type="button" role="tab" aria-controls="Cardiology"
+                        aria-selected="true">Cardiology</button>
+                </li>
+                <li class="nav-item" role="presentation">
+                    <button class="nav-link" id="Neurology-tab" data-bs-toggle="tab" data-bs-target="#Neurology"
+                        type="button" role="tab" aria-controls="Neurology" aria-selected="false">Neurology</button>
+                </li>
+                <li class="nav-item" role="presentation">
+                    <button class="nav-link" id="Orthopedic-tab" data-bs-toggle="tab" data-bs-target="#Orthopedic"
+                        type="button" role="tab" aria-controls="Orthopedic" aria-selected="false">Orthopedic</button>
+                </li>
+                <li class="nav-item" role="presentation">
+                    <button class="nav-link" id="Pediatrics-tab" data-bs-toggle="tab" data-bs-target="#Pediatrics"
+                        type="button" role="tab" aria-controls="contact" aria-selected="false">Pediatrics</button>
+                </li>
+            </ul>
+        </div>
+        <!-- tabs -->
+        <div class="tab-content text-start pt-5" id="myTabContent">
+            <div class="tab-pane fade show active" id="Cardiology" role="tabpanel" aria-labelledby="Cardiology-tab">
+                <!-- Cardiology section -->
+                <h4>Cardiology Department</h4>
+                <p>Our cardiology department offeres comprehensive cardiac care inncluding diagnosis, treatment, and
+                    prevention of heart diseases.
+                    We are equipped with advanced technology for procedures like angiography, angioplasty, adn cardiac
+                    surgery.</p>
+                <div class="row row-2">
+                    <div class="col col-2">
+                        <p>&checkmark;Advanced ECG and Echo facilities</p>
+                        <p>&checkmark;24/7 Emergency cardiac care</p>
+                        <p>&checkmark;Cardiac rehabilitation programs</p>
+                    </div>
+                    <div class="col col-2" style="margin-left:200px">
+                        <p>&checkmark;Interventional cardiology</p>
+                        <p>&checkmark;Prevention cardiology</p>
+                        <p>&checkmark;Cardiac surgery</p>
+                    </div>
+                </div>
+            </div>
+            <!-- Neurology -->
+            <div class="tab-pane fade" id="Neurology" role="tabpanel" aria-labelledby="Neurology-tab">
+                <h4>Neurology Department</h4>
+                <p>Our neurology department specializes in treating disorders of the brain, spinal cord, and nervous
+                    system. We offer advanced diagnostic and treatment
+                    options for varioys neurological conditions.</p>
+                <div class="row row-2">
+                    <div class="col col-2">
+                        <p>&checkmark;Advanced brain imaging (MRI/CT)</p>
+                        <p>&checkmark;Stroke care unit</p>
+                        <p>&checkmark;Epilepsy management</p>
+                    </div>
+                    <div class="col col-2" style="margin-left:200px">
+                        <p>&checkmark;Movement disorder clinic</p>
+                        <p>&checkmark;Headache and migraine treatment</p>
+                        <p>&checkmark;Neurosurgery services</p>
+                    </div>
+                </div>
+            </div>
+            <!-- Orthopedic -->
+            <div class="tab-pane fade" id="Orthopedic" role="tabpanel" aria-labelledby="Orthopedic-tab">
+                <h4>Orthopedic Department</h4>
+                <p>We provide comprehensive orthopedic care for bone, joint and musculoskeletal conditions. Our team
+                    specializes in both surgical
+                    and non-surgical and non-surgical treatments.</p>
+                <div class="row row-2">
+                    <div class="col col-2">
+                        <p>&checkmark;Joint repplacement surgery</p>
+                        <p>&checkmark;Sports injury treatment</p>
+                        <p>&checkmark;Spine surgery</p>
+                    </div>
+                    <div class="col col-2" style="margin-left:200px">
+                        <p>&checkmark;Arthroscopic surgery</p>
+                        <p>&checkmark;Trauma care</p>
+                        <p>&checkmark;Rehabilitation services</p>
+                    </div>
+                </div>
+            </div>
+            <!-- Pediatrics -->
+            <div class="tab-pane fade" id="Pediatrics" role="tabpanel" aria-labelledby="Pediatric-tab">
+                <h4>Pediatrics</h4>
+                <p>Our pediatriccs department is dedicated to providing comprehensive healthcare fro infants, children,
+                    and adolescnets. We focus on preventive care, diagnosis, and treatment of
+                    childhood illness.</p>
+                <div class="row row-2">
+                    <div class="col col-2">
+                        <p>&checkmark;Well-child check-ups</p>
+                        <p>&checkmark;Vaccination programs</p>
+                        <p>&checkmark;Growth monitoring</p>
+                    </div>
+                    <div class="col col-2" style="margin-left:200px">
+                        <p>&checkmark;Neonatal care</p>
+                        <p>&checkmark;Pediatric emergency care</p>
+                        <p>&checkmark;Developmental assesments</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <h2 class="text-center p-5" id="visit">Visiting Hours & Schedule</h2>
+    <table class="table table-hover border border-2 m-auto" style="width:60%;">
+        <thead>
+            <tr>
+                <th style="background-color:lightblue;">Departmen</th>
+                <th style="background-color:lightblue;">Weekdays</th>
+                <th style="background-color:lightblue;">Saturday</th>
+                <th style="background-color:lightblue;">Sunday</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <th>General Medicine</th>
+                <td>9:00 AM -5:00 PM</td>
+                <td>9:00 AM -2:00 PM</td>
+                <td class="text-danger">Closed</td>
+            </tr>
+            <tr>
+                <th>Cardiology</th>
+                <td>10:00 AM - 6:00 PM</td>
+                <td>10:00 AM - 3:00 PM</td>
+                <td class="text-success">Emergency</td>
+            </tr>
+            <tr>
+                <th>Pediatrics</th>
+                <td>8:00 AM - 4:00 PM</td>
+                <td>8:00 AM - 1:00 PM</td>
+                <td class="text-danger">Closed</td>
+            </tr>
+            <tr>
+                <th>Orthopedics</th>
+                <td>9:00 AM - :500 PM</td>
+                <td>9:00 AM - 2:00 PM</td>
+                <td class="text-danger">Closed</td>
+            </tr>
+            <tr>
+                <th>Emergency</th>
+                <td class="text-success">24/7</td>
+                <td class="text-success">24/7</td>
+                <td class="text-success">24/7</td>
+            </tr>
+        </tbody>
+    </table>
+    <div class="container border border-2 text-center mt-3 " style="width:60%;background-color:lightblue;">
+        <p class="text-success"><b> Note:</b> Appointments are recommended. Walk-ins are accepted based on
+            availability. Emergency srvices avialabel 24/7</p>
+    </div>
+    <div class="container">
+        <div class="section-title text-center mt-3 mb-3" id="contactus" style="font-size:2rem; font-weight:700;">
+            Contanct Us</div>
+        <div class="row g-4 mb-3">
+            <div class="col-lg-4 col-md-6">
+                <div class="card service-card text-center p-3">
+                    <img src="./images/pin.jpg" style="height:75px;width:100px;margin:auto;">
+                    <h6>Address</h6>
+                    <p>123 Healthcare Avenue<br>
+                        Medical District<br>
+                        New York,NY 10001.</p>
+                </div>
+            </div>
+            <div class="col-lg-4 col-md-6">
+                <div class="card service-card text-center p-3">
+                    <img src="./images/call.jpg" style="height:75px;width:100px;margin:auto;">
+                    <h6>Phone</h6>
+                    <p>Emergency:911<br>
+                        Main:(555) 123-4567<br>
+                        Appointments: (555)123-4568.</p>
+                </div>
+            </div>
+            <div class="col-lg-4 col-md-6">
+                <div class="card service-card text-center p-3">
+                    <img src="./images/msg.jpg" style="height:75px;width:100px;margin:auto;">
+                    <h6>Email</h6>
+                    <p>info@SaiSuper-hospital.com<br>
+                        appointment@SaiSuper-hospital.com<br>
+                        emergency@SaiSuper-hospital.com</p>
+                </div>
+            </div>
+        </div>
+    </div>
+    </div>
+    <footer>
+        <div class="d-flex bg-dark w-auto" style="width:97%;padding:20px;gap:20;justify-content:space-around;">
+            <div>
+                <strong class="text-light">Sai Super Hospital</strong>
+                <p class="text-secondary">Committed to providing quality healthcare services with compassion and
+                    excellence.</p>
+            </div>
+            <div class="li-style-none">
+                <strong class="text-light">Quick Links</strong>
+                <p><a href="#" class="text-decoration-none text-secondary">Order Tracking</a></p>
+                <p><a href="#" class="text-decoration-none text-secondary">Services</a></p>
+                <p><a href="#" class="text-decoration-none text-secondary">Doctors</a></p>
+                <p><a href="#" class="text-decoration-none text-secondary">Contacts</a></p>
+            </div>
+            <div>
+                <strong class="text-light">Opening Hours</strong>
+                <p><a href="#" class="text-decoration-none text-secondary">Monday-Friday:24/7</a></p>
+                <p><a href="#" class="text-decoration-none text-secondary">Saturday:24/7</a></p>
+                <p><a href="#" class="text-decoration-none text-secondary">Sunday:24/7</a></p>
+            </div>
+        </div>
+        <div class="text-center bg-dark">
+            <p class="text-secondary">&copy;2025 Sai Super Hospital. All rights reserved.</p>
+        </div>
+    </footer>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+
+</html>
